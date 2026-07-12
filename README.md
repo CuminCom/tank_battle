@@ -42,10 +42,6 @@ npx http-server
 - Web Audio API
 - 纯前端，无需任何依赖
 
-## 📸 截图
-
-![游戏截图](screenshot.png)
-
 ---
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
